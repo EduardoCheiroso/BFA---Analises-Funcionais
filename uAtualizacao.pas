@@ -9,9 +9,9 @@ uses
 
 const
   URL_API_ULTIMA_RELEASE =
-    'https://api.github.com/repos/EduardoCheiroso/BFA---Analises-Funcionais/releases/latest';
+    'https://api.github.com/repos/EduardoSilvaMM/BFA---Analises-Funcionais/releases/latest';
   URL_PAGINA_RELEASES =
-    'https://github.com/EduardoCheiroso/BFA---Analises-Funcionais/releases';
+    'https://github.com/EduardoSilvaMM/BFA---Analises-Funcionais/releases';
   TIMEOUT_ATUALIZACAO_MS = 10000;
 
 type
