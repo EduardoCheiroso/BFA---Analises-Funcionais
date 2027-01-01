@@ -1,0 +1,33 @@
+# Compilados e gerados pelo Lazarus / Free Pascal
+*.o
+*.ppu
+*.compiled
+*.res
+*.exe
+*.dbg
+*.rst
+*.a
+*.or
+lib/
+backup/
+*.lps
+
+# Executável Linux na raiz e pastas de distribuição
+/BFA
+DIST_BINARIOS/
+RELEASE/
+
+# Preferências pessoais e atalhos locais
+bfa.prefs.json
+BFA.desktop
+
+# Cópias de segurança e temporários
+*.bak
+*.bak[0-9]
+*.tmp
+*~
+
+# Arquivos de casos clínicos e quadros pessoais (apenas o exemplo fictício fica no repositório)
+*.json
+*.bfaboard
+!examples/*.json

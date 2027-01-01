@@ -1,0 +1,572 @@
+{
+  "versao_formato": 1,
+  "criado_em": "2026-01-21T10:00:00",
+  "atualizado_em": "2026-01-21T10:20:00",
+  "configuracoes": {
+    "tema_escuro": true,
+    "snap_grade": true,
+    "tamanho_grade": 20,
+    "ultimo_caso_id": "c-mcqueen-exemplo",
+    "mostrar_minimapa": true,
+    "caderno_aberto": true,
+    "largura_caderno": 350,
+    "analises_aberto": true,
+    "largura_analises": 280,
+    "mostrar_barra_simbolos": false,
+    "tamanho_fonte": 10,
+    "modo_grafo_solto": false
+  },
+  "casos": [
+    {
+      "id": "c-mcqueen-exemplo",
+      "codigo": "Exemplo: Relâmpago McQueen (personagem fictício)",
+      "observacoes": "CASO DE EXEMPLO FICTÍCIO (ilustrativo). Baseado na análise funcional do personagem Relâmpago McQueen (filme Carros), contendo comportamentos-alvo, contingências de 4 episódios, ligações funcionais, análise molar e hipóteses de intervenção.",
+      "criado_em": "2026-01-21T10:00:00",
+      "comportamentos": [
+        {
+          "id": "b-mcq-a",
+          "nome": "Competitividade e busca de reconhecimento",
+          "definicao_operacional": "Emitir manobras arriscadas, ultrapassagens agressivas, recitar lemas de autoafirmação e buscar aplausos, pódio e atenção da mídia/público.",
+          "cor_hex": "#EA580C",
+          "status": "ativo"
+        },
+        {
+          "id": "b-mcq-b",
+          "nome": "Ignorar orientações e recusar ajuda",
+          "definicao_operacional": "Desconsiderar instruções técnicas da equipe, de pilotos experientes ou de Doc Hudson; tentar resolver tarefas e fugas sozinho ou de forma impulsiva.",
+          "cor_hex": "#DC2626",
+          "status": "ativo"
+        },
+        {
+          "id": "b-mcq-c",
+          "nome": "Esquiva social",
+          "definicao_operacional": "Evitar fãs, manter-se distante e pouco engajado em eventos sociais e permanecer em silêncio diante de perguntas sobre amizades e vínculos.",
+          "cor_hex": "#7C3AED",
+          "status": "ativo"
+        },
+        {
+          "id": "b-mcq-d",
+          "nome": "Cooperação e apoio ao outro",
+          "definicao_operacional": "Abrir mão de vantagem própria para auxiliar outro competidor (empurrar King até a chegada) ou atender ao desejo de um amigo (passeio de helicóptero para Mate).",
+          "cor_hex": "#10B981",
+          "status": "ativo"
+        },
+        {
+          "id": "b-mcq-e",
+          "nome": "Aproximação social e vínculo com a comunidade",
+          "definicao_operacional": "Engajar-se em atividades compartilhadas (brincadeira com Mate), ouvir histórias com interesse (passeio com Sally) e permanecer voluntariamente em Radiator Springs.",
+          "cor_hex": "#2563EB",
+          "status": "ativo"
+        }
+      ],
+      "linhas": [
+        {
+          "id": "l-mcq-1",
+          "numero_curto": 1,
+          "comportamento_id": "b-mcq-a",
+          "data": "2026-01-01",
+          "fase": "Episódio 1 - Copa Pistão",
+          "antecedente": "Início de corrida.",
+          "resposta": "Recitar lema “Eu sou a velocidade” enquanto imagina desempenho na corrida.",
+          "consequencia": "Garantir boa posição na corrida.",
+          "funcao": "Reforço negativo.",
+          "operacao_motivadora": "",
+          "contagem": 1,
+          "liga_se_a": [
+            "l-mcq-2"
+          ],
+          "observacoes": "Data ilustrativa. Regra: Ser o primeiro estreante campeão da competição. Efeito: Se sentir emocionalmente preparado para a corrida; aumento de foco e sensação de alívio em relação à pressão da corrida.",
+          "historico": [
+            "2026-01-01: Registro ilustrativo importado do caso de exemplo"
+          ]
+        },
+        {
+          "id": "l-mcq-2",
+          "numero_curto": 2,
+          "comportamento_id": "b-mcq-a",
+          "data": "2026-01-02",
+          "fase": "Episódio 1 - Copa Pistão",
+          "antecedente": "Ver outros competidores na sua frente.",
+          "resposta": "Ser desleal com os outros competidores ao fazer uma ultrapassagem irregular.",
+          "consequencia": "Garantir uma melhor posição na corrida; receber aplausos do público.",
+          "funcao": "Reforço positivo",
+          "operacao_motivadora": "",
+          "contagem": 1,
+          "liga_se_a": [
+            "l-mcq-3"
+          ],
+          "observacoes": "Data ilustrativa. Regra: Ser o primeiro estreante campeão da competição. Efeito: Aumento da frequência de comportamentos competitivos e desleais.",
+          "historico": [
+            "2026-01-02: Registro ilustrativo importado do caso de exemplo"
+          ]
+        },
+        {
+          "id": "l-mcq-3",
+          "numero_curto": 3,
+          "comportamento_id": "b-mcq-a",
+          "data": "2026-01-03",
+          "fase": "Episódio 1 - Copa Pistão",
+          "antecedente": "Aplausos da torcida após ultrapassagens e manobras arriscadas.",
+          "resposta": "Fazer caretas, manobras e ultrapassagens performáticas para chamar atenção do público.",
+          "consequencia": "Receber mais aplausos e atenção do público.",
+          "funcao": "Reforço positivo",
+          "operacao_motivadora": "",
+          "contagem": 1,
+          "liga_se_a": [
+            "l-mcq-4"
+          ],
+          "observacoes": "Data ilustrativa. Efeito: Aumento da frequência de comportamentos exibicionistas, competitivos e arriscados.",
+          "historico": [
+            "2026-01-03: Registro ilustrativo importado do caso de exemplo"
+          ]
+        },
+        {
+          "id": "l-mcq-4",
+          "numero_curto": 4,
+          "comportamento_id": "b-mcq-b",
+          "data": "2026-01-04",
+          "fase": "Episódio 1 - Copa Pistão",
+          "antecedente": "Equipe sinaliza troca de pneus; estar na liderança da corrida.",
+          "resposta": "Recusa a orientação da equipe e permanece na pista.",
+          "consequencia": "Mantém posição de destaque/pódio na corrida; recebe atenção do público; invalidação da equipe.",
+          "funcao": "Reforço positivo.",
+          "operacao_motivadora": "",
+          "contagem": 1,
+          "liga_se_a": [
+            "l-mcq-5",
+            "l-mcq-6"
+          ],
+          "observacoes": "Data ilustrativa. Efeito: Aumento da frequência de permanecer correndo por meio de estratégias perigosas.",
+          "historico": [
+            "2026-01-04: Registro ilustrativo importado do caso de exemplo"
+          ]
+        },
+        {
+          "id": "l-mcq-5",
+          "numero_curto": 5,
+          "comportamento_id": "b-mcq-a",
+          "data": "2026-01-05",
+          "fase": "Episódio 1 - Copa Pistão",
+          "antecedente": "Pneu estoura; acidente na pista; linha de chegada próxima.",
+          "resposta": "Se esforça para pular pelos adversários caídos e atravessar a linha de chegada.",
+          "consequencia": "Mantém posição de pódio na corrida.",
+          "funcao": "Reforço positivo",
+          "operacao_motivadora": "",
+          "contagem": 1,
+          "liga_se_a": [
+            "l-mcq-8"
+          ],
+          "observacoes": "Data ilustrativa. Efeito: Fortalecimento de estratégias competitivas extremas para obtenção de vitória.",
+          "historico": [
+            "2026-01-05: Registro ilustrativo importado do caso de exemplo"
+          ]
+        },
+        {
+          "id": "l-mcq-6",
+          "numero_curto": 6,
+          "comportamento_id": "b-mcq-a",
+          "data": "2026-01-06",
+          "fase": "Episódio 1 - Copa Pistão",
+          "antecedente": "Mídia faz perguntas; fãs gritam o seu nome.",
+          "resposta": "Faz comentários de autovalorização desvalorizando a equipe.",
+          "consequencia": "Equipe se demite; recebe elogios e atenção dos fãs.",
+          "funcao": "Reforço positivo.",
+          "operacao_motivadora": "",
+          "contagem": 1,
+          "liga_se_a": [
+            "l-mcq-7"
+          ],
+          "observacoes": "Data ilustrativa. Efeito: Aumento da frequência de comportamentos arrogantes e individualistas.",
+          "historico": [
+            "2026-01-06: Registro ilustrativo importado do caso de exemplo"
+          ]
+        },
+        {
+          "id": "l-mcq-7",
+          "numero_curto": 7,
+          "comportamento_id": "b-mcq-b",
+          "data": "2026-01-07",
+          "fase": "Episódio 1 - Copa Pistão",
+          "antecedente": "Posição de pódio na corrida; aposentadoria do adversário que está dando bronca; validação do público.",
+          "resposta": "Ignorar conselhos do adversário experiente.",
+          "consequencia": "Mantém foco em status associado à equipe prestigiada e evita contato com críticas.",
+          "funcao": "Reforço negativo",
+          "operacao_motivadora": "",
+          "contagem": 1,
+          "liga_se_a": [],
+          "observacoes": "Data ilustrativa. Regra: Possível vaga em escuderia prestigiada socialmente. Efeito: Aumenta a frequência de comportamentos que possibilitem a entrada na equipe e a manutenção social.",
+          "historico": [
+            "2026-01-07: Registro ilustrativo importado do caso de exemplo"
+          ]
+        },
+        {
+          "id": "l-mcq-8",
+          "numero_curto": 8,
+          "comportamento_id": "b-mcq-a",
+          "data": "2026-01-08",
+          "fase": "Episódio 1 - Copa Pistão",
+          "antecedente": "Boa posição na corrida; informação de que saíram os resultados da corrida.",
+          "resposta": "Pula para o pódio sem escutar todas as informações.",
+          "consequencia": "Seu adversário zomba de sua atitude após o empate ser anunciado.",
+          "funcao": "Punição positiva.",
+          "operacao_motivadora": "",
+          "contagem": 1,
+          "liga_se_a": [
+            "l-mcq-9"
+          ],
+          "observacoes": "Data ilustrativa. Efeito: Redução momentânea da autoconfiança.",
+          "historico": [
+            "2026-01-08: Registro ilustrativo importado do caso de exemplo"
+          ]
+        },
+        {
+          "id": "l-mcq-9",
+          "numero_curto": 9,
+          "comportamento_id": "b-mcq-c",
+          "data": "2026-01-09",
+          "fase": "Episódio 1 - Copa Pistão",
+          "antecedente": "Coletiva de patrocínio; fãs presentes.",
+          "resposta": "Se esconder dos fãs.",
+          "consequencia": "Redução de interação com fãs.",
+          "funcao": "Esquiva.",
+          "operacao_motivadora": "",
+          "contagem": 1,
+          "liga_se_a": [
+            "l-mcq-10"
+          ],
+          "observacoes": "Data ilustrativa. Regra: Aversão com carros enferrujados. Efeito: Aumenta a frequência de comportamentos de esquiva diante de estímulo aversivo.",
+          "historico": [
+            "2026-01-09: Registro ilustrativo importado do caso de exemplo"
+          ]
+        },
+        {
+          "id": "l-mcq-10",
+          "numero_curto": 10,
+          "comportamento_id": "b-mcq-c",
+          "data": "2026-01-10",
+          "fase": "Episódio 1 - Copa Pistão",
+          "antecedente": "Disfarce cai; fãs o encontram.",
+          "resposta": "Comportar-se de forma distante e pouco engajada.",
+          "consequencia": "Encerramento rápido da entrevista.",
+          "funcao": "Reforço negativo.",
+          "operacao_motivadora": "",
+          "contagem": 1,
+          "liga_se_a": [
+            "l-mcq-11"
+          ],
+          "observacoes": "Data ilustrativa. Efeito: Aumenta a frequência de comportamentos de evitação social.",
+          "historico": [
+            "2026-01-10: Registro ilustrativo importado do caso de exemplo"
+          ]
+        },
+        {
+          "id": "l-mcq-11",
+          "numero_curto": 11,
+          "comportamento_id": "b-mcq-c",
+          "data": "2026-01-11",
+          "fase": "Episódio 1 - Copa Pistão",
+          "antecedente": "Ligação do empresário; empresário pergunta quais amigos serão convidados para a possível festa.",
+          "resposta": "Permanecer em silêncio por não conseguir pensar em algum amigo.",
+          "consequencia": "Encerramento da conversa sobre vínculos sociais.",
+          "funcao": "Esquiva.",
+          "operacao_motivadora": "",
+          "contagem": 1,
+          "liga_se_a": [
+            "l-mcq-12"
+          ],
+          "observacoes": "Data ilustrativa. Efeito: Possível escassez social e dificuldades de manter vínculos.",
+          "historico": [
+            "2026-01-11: Registro ilustrativo importado do caso de exemplo"
+          ]
+        },
+        {
+          "id": "l-mcq-12",
+          "numero_curto": 12,
+          "comportamento_id": "b-mcq-a",
+          "data": "2026-01-12",
+          "fase": "Episódio 2 - Radiator Springs",
+          "antecedente": "Ocorre punição judicial pela destruição da estrada.",
+          "resposta": "Tenta usar fama e status para evitar a punição e convencer os moradores a liberá-lo.",
+          "consequencia": "Suas tentativas são rejeitadas e ele permanece obrigado a cumprir a sentença.",
+          "funcao": "Extinção.",
+          "operacao_motivadora": "",
+          "contagem": 1,
+          "liga_se_a": [
+            "l-mcq-13",
+            "l-mcq-14"
+          ],
+          "observacoes": "Data ilustrativa. Efeito: Redução gradual da eficácia de comportamentos baseados exclusivamente em fama e prestígio.",
+          "historico": [
+            "2026-01-12: Registro ilustrativo importado do caso de exemplo"
+          ]
+        },
+        {
+          "id": "l-mcq-13",
+          "numero_curto": 13,
+          "comportamento_id": "b-mcq-b",
+          "data": "2026-01-13",
+          "fase": "Episódio 2 - Radiator Springs",
+          "antecedente": "Mate o solta durante o início do trabalho; Copa Pistão iniciando em poucos dias.",
+          "resposta": "Tenta fugir sozinho de Radiator Springs.",
+          "consequencia": "Fica sem combustível e precisa retornar para a cidade.",
+          "funcao": "Punição negativa/extinção.",
+          "operacao_motivadora": "",
+          "contagem": 1,
+          "liga_se_a": [
+            "l-mcq-14"
+          ],
+          "observacoes": "Data ilustrativa. Efeito: Redução da frequência de respostas impulsivas de fuga sem planejamento. Classificação a revisar: ficar sem combustível e precisar retornar acrescenta consequência aversiva/custo de resposta (mais próximo de punição do que extinção pura).",
+          "historico": [
+            "2026-01-13: Registro ilustrativo importado do caso de exemplo"
+          ]
+        },
+        {
+          "id": "l-mcq-14",
+          "numero_curto": 14,
+          "comportamento_id": "b-mcq-b",
+          "data": "2026-01-14",
+          "fase": "Episódio 2 - Radiator Springs",
+          "antecedente": "Ser obrigado pelo juiz Doc Hudson a refazer a estrada como punição.",
+          "resposta": "Faz a pavimentação em alta velocidade e sem cuidado.",
+          "consequencia": "Estrada fica torta e inadequada, sendo obrigado a refazer todo o trabalho.",
+          "funcao": "Punição positiva.",
+          "operacao_motivadora": "",
+          "contagem": 1,
+          "liga_se_a": [
+            "l-mcq-15"
+          ],
+          "observacoes": "Data ilustrativa. Efeito: Redução temporária de respostas impulsivas e descuidadas.",
+          "historico": [
+            "2026-01-14: Registro ilustrativo importado do caso de exemplo"
+          ]
+        },
+        {
+          "id": "l-mcq-15",
+          "numero_curto": 15,
+          "comportamento_id": "b-mcq-e",
+          "data": "2026-01-15",
+          "fase": "Episódio 2 - Radiator Springs",
+          "antecedente": "Nova exigência de reconstruir a estrada corretamente.",
+          "resposta": "Executa a tarefa com mais atenção e seguindo orientações.",
+          "consequencia": "Aproxima-se de terminar a pena e recuperar sua liberdade.",
+          "funcao": "Reforço negativo.",
+          "operacao_motivadora": "",
+          "contagem": 1,
+          "liga_se_a": [
+            "l-mcq-16"
+          ],
+          "observacoes": "Data ilustrativa. Efeito: Aumento da frequência de seguir instruções para remover condições aversivas.",
+          "historico": [
+            "2026-01-15: Registro ilustrativo importado do caso de exemplo"
+          ]
+        },
+        {
+          "id": "l-mcq-16",
+          "numero_curto": 16,
+          "comportamento_id": "b-mcq-b",
+          "data": "2026-01-16",
+          "fase": "Episódio 2 - Radiator Springs",
+          "antecedente": "Doc tenta ajudar McQueen a aprender técnicas de curva na pista de terra; orientações de Doc e repetidas falhas anteriores.",
+          "resposta": "Ignora as instruções e tenta usar apenas velocidade. Testa as técnicas ensinadas anteriormente na corrida.",
+          "consequencia": "Perde o controle e sai da pista. Consegue realizar a curva com sucesso.",
+          "funcao": "Punição negativa. Reforço positivo.",
+          "operacao_motivadora": "",
+          "contagem": 1,
+          "liga_se_a": [
+            "l-mcq-17",
+            "l-mcq-20"
+          ],
+          "observacoes": "Data ilustrativa. Efeito: Redução da confiança excessiva em estratégias antigas; aumento da probabilidade de seguir orientações de especialistas. Classificação a revisar: perder o controle e sair da pista acrescenta estímulo aversivo (mais próximo de punição positiva do que punição negativa), e a linha agrupa duas contingências distintas (ignorar vs. testar técnicas).",
+          "historico": [
+            "2026-01-16: Registro ilustrativo importado do caso de exemplo"
+          ]
+        },
+        {
+          "id": "l-mcq-17",
+          "numero_curto": 17,
+          "comportamento_id": "b-mcq-e",
+          "data": "2026-01-17",
+          "fase": "Episódio 3 - Vínculos",
+          "antecedente": "Mate apresenta brincadeira de buzinar para os tratores; não ter buzina.",
+          "resposta": "Acelerar para assustar os tratores.",
+          "consequencia": "Os tratores se assustam com o ronco do motor, recebendo aprovação de Mate e fortalecimento do vínculo com o amigo.",
+          "funcao": "Reforço positivo.",
+          "operacao_motivadora": "",
+          "contagem": 1,
+          "liga_se_a": [
+            "l-mcq-18",
+            "l-mcq-19",
+            "l-mcq-21"
+          ],
+          "observacoes": "Data ilustrativa. Efeito: Aumento de comportamentos cooperativos e de pertencimento ao grupo.",
+          "historico": [
+            "2026-01-17: Registro ilustrativo importado do caso de exemplo"
+          ]
+        },
+        {
+          "id": "l-mcq-18",
+          "numero_curto": 18,
+          "comportamento_id": "b-mcq-e",
+          "data": "2026-01-18",
+          "fase": "Episódio 3 - Vínculos",
+          "antecedente": "Sally apresenta a história de Radiator Springs e mostra locais abandonados da cidade.",
+          "resposta": "Escuta atentamente e acompanha o passeio.",
+          "consequencia": "Recebe atenção social, afeto e novas informações sobre a cidade.",
+          "funcao": "Reforço positivo.",
+          "operacao_motivadora": "",
+          "contagem": 1,
+          "liga_se_a": [
+            "l-mcq-19"
+          ],
+          "observacoes": "Data ilustrativa. Efeito: Aumento do interesse por vínculos interpessoais e pela comunidade.",
+          "historico": [
+            "2026-01-18: Registro ilustrativo importado do caso de exemplo"
+          ]
+        },
+        {
+          "id": "l-mcq-19",
+          "numero_curto": 19,
+          "comportamento_id": "b-mcq-e",
+          "data": "2026-01-19",
+          "fase": "Episódio 3 - Vínculos",
+          "antecedente": "Interações sociais com moradores da cidade.",
+          "resposta": "Permanece mais tempo na cidade mesmo após cumprir a punição.",
+          "consequencia": "Obtém experiências sociais reforçadoras; gratificação dos novos amigos.",
+          "funcao": "Reforço positivo.",
+          "operacao_motivadora": "",
+          "contagem": 1,
+          "liga_se_a": [
+            "l-mcq-20"
+          ],
+          "observacoes": "Data ilustrativa. Efeito: Fortalecimento de comportamentos de aproximação social.",
+          "historico": [
+            "2026-01-19: Registro ilustrativo importado do caso de exemplo"
+          ]
+        },
+        {
+          "id": "l-mcq-20",
+          "numero_curto": 20,
+          "comportamento_id": "b-mcq-d",
+          "data": "2026-01-20",
+          "fase": "Episódio 4 - Final",
+          "antecedente": "King sofre grave acidente próximo à linha de chegada; linha de chegada próxima.",
+          "resposta": "Freia, abandona a disputa pela vitória e retorna para empurrar King até a linha de chegada.",
+          "consequencia": "Recebe admiração do público, reconhecimento dos competidores e aprovação social ampla.",
+          "funcao": "Reforço positivo.",
+          "operacao_motivadora": "",
+          "contagem": 1,
+          "liga_se_a": [
+            "l-mcq-21"
+          ],
+          "observacoes": "Data ilustrativa. Regra: Conhecimento sobre a história de Doc. Efeito: Aumento da probabilidade de comportamentos cooperativos e empáticos.",
+          "historico": [
+            "2026-01-20: Registro ilustrativo importado do caso de exemplo"
+          ]
+        },
+        {
+          "id": "l-mcq-21",
+          "numero_curto": 21,
+          "comportamento_id": "b-mcq-d",
+          "data": "2026-01-21",
+          "fase": "Episódio 4 - Final",
+          "antecedente": "Mate demonstra entusiasmo e admiração por McQueen; pedido de Mate para andar de helicóptero.",
+          "resposta": "McQueen pede para a equipe que o Mate tenha um passeio de helicóptero.",
+          "consequencia": "Amigo demonstra felicidade e o agradece.",
+          "funcao": "Reforço positivo.",
+          "operacao_motivadora": "",
+          "contagem": 1,
+          "liga_se_a": [],
+          "observacoes": "Data ilustrativa. Efeito: Aumento da frequência de comportamentos de amizade e consideração pelo outro.",
+          "historico": [
+            "2026-01-21: Registro ilustrativo importado do caso de exemplo"
+          ]
+        }
+      ],
+      "notas_caderno": [
+        {
+          "id": "n-mcq-1",
+          "tipo": "hipotese_funcional",
+          "status": "em_teste",
+          "texto": "[EXEMPLO FICTÍCIO — ANÁLISE MOLAR]\nPadrão: Competitividade excessiva, busca por reconhecimento social, arrogância e dificuldade em estabelecer vínculos interpessoais.\n• Comportamentos do padrão: ignorar orientações da equipe (#4, #7, #16), desvalorizar colegas (#6), priorizar vitória acima das relações (#2, #5), buscar atenção da mídia/público (#3), rejeitar ajuda e evitar vínculos (#9, #10, #11).\n• História de aquisição: sonho de correr na Copa Pistão, sucesso precoce com vitórias, fama, admiração dos fãs e oportunidades que emparelharam vencer com reconhecimento social e status.\n• Contextos mantenedores: ambiente competitivo, pressão por resultados, interesse na Dinoco, valorização social da performance e atenção constante da mídia.\n• Consequências que fortalecem: elogios do público, reconhecimento da mídia, prestígio social e manutenção da posição de destaque.\n• Consequências que enfraquecem: demissão da equipe (#6), rejeição em Radiator Springs (#12), fracassos por impulsividade (#13, #14, #16) e desenvolvimento de vínculos com Mate, Sally e Doc Hudson (#17-#21).",
+          "referencias": [
+            "#2",
+            "#3",
+            "#4",
+            "#5",
+            "#6",
+            "#7",
+            "#9",
+            "#10",
+            "#11",
+            "#12",
+            "#13",
+            "#14",
+            "#16",
+            "#17",
+            "#18",
+            "#19",
+            "#20",
+            "#21"
+          ],
+          "data_hora": "2026-01-21T10:00:00"
+        },
+        {
+          "id": "n-mcq-2",
+          "tipo": "pendencia",
+          "status": "aberta",
+          "texto": "[EXEMPLO FICTÍCIO — INVESTIGAÇÃO PENDENTE]\nInformações importantes que ainda precisam ser investigadas:\n• História de vida e histórico de reforçamento relacionado à competição e às interações sociais;\n• Histórico familiar e contexto de trabalho (exigências de superiores/patrocinadores e relações interpessoais na equipe);\n• Avaliação das demandas de performance e resultados para o delineamento clínico;\n• Histórico de aprendizagem ligado ao sucesso esportivo, competitividade e reconhecimento social.",
+          "referencias": [
+            "#1",
+            "#6",
+            "#9",
+            "#11"
+          ],
+          "data_hora": "2026-01-21T10:05:00"
+        },
+        {
+          "id": "n-mcq-3",
+          "tipo": "hipotese_tratamento",
+          "status": "aberta",
+          "texto": "[EXEMPLO FICTÍCIO — INTERVENÇÃO 1: REPERTÓRIO SOCIAL E COOPERATIVO]\nAmpliar o repertório social e cooperativo: categorizar falas sobre contextos competitivos e relacionais, solicitar relatos de situações em que agiu sozinho ou evitou vínculos (#4, #6, #11) e realizar treino de habilidades sociais (escuta ativa, pedir ajuda, receber críticas/ordens, comunicação assertiva e cooperação), com reforçamento diferencial de respostas pró-sociais (#17-#21).",
+          "referencias": [
+            "#4",
+            "#6",
+            "#11",
+            "#17",
+            "#18",
+            "#19",
+            "#20",
+            "#21"
+          ],
+          "data_hora": "2026-01-21T10:10:00"
+        },
+        {
+          "id": "n-mcq-4",
+          "tipo": "hipotese_tratamento",
+          "status": "aberta",
+          "texto": "[EXEMPLO FICTÍCIO — INTERVENÇÃO 2: FLEXIBILIZAÇÃO DE AUTORREGRAS]\nIdentificar e flexibilizar autorregras rígidas (ex.: “sou a velocidade e devo sempre vencer”, “preciso ser o primeiro estreante campeão”, “não devo me associar a carros enferrujados”) presentes em #1, #2, #7 e #9, favorecendo maior sensibilidade às contingências naturais presentes no contexto competitivo e interpessoal.",
+          "referencias": [
+            "#1",
+            "#2",
+            "#7",
+            "#9"
+          ],
+          "data_hora": "2026-01-21T10:15:00"
+        },
+        {
+          "id": "n-mcq-5",
+          "tipo": "hipotese_tratamento",
+          "status": "aberta",
+          "texto": "[EXEMPLO FICTÍCIO — INTERVENÇÃO 3: MANEJO DE ANSIEDADE E ESTRESSE]\nExplorar como o personagem lida com ansiedade e estresse competitivo a curto e longo prazo (#1, #8, #14) e introduzir práticas de mindfulness e aceitação voltadas a sentimentos e pensamentos ligados às metas.",
+          "referencias": [
+            "#1",
+            "#8",
+            "#14"
+          ],
+          "data_hora": "2026-01-21T10:20:00"
+        }
+      ],
+      "posicoes_grafo": []
+    }
+  ]
+}
